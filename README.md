@@ -322,5 +322,3 @@ function custom_browpay_icon( $icon_url ) {
 Contributions are welcome! Please follow WordPress coding standards and test thoroughly before submitting.
 
 ---
-
-**Made with ❤️ by Manus**
