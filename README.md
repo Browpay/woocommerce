@@ -116,10 +116,7 @@ This plugin integrates Browpay payment gateway with WooCommerce, allowing you to
 
 The plugin uses the following Browpay API endpoints:
 
-### Test Environment
-- Base URL: `https://s-api.browpay.com/v1/`
-
-### Production Environment
+### Environment
 - Base URL: `https://api.browpay.com/v1/`
 
 ### Endpoints Used
